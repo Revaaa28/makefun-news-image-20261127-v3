@@ -1,12 +1,14 @@
-[![make.fun — news-image-20261127](https://make.fun/badge/news-image-20261127.svg?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
-[![rank](https://make.fun/badge/news-image-20261127/Revaaa28/makefun-news-image-20261127-v3/rank.svg?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)](https://make.fun/bounty/news-image-20261127/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
-[![reward](https://make.fun/badge/news-image-20261127/reward.svg?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![make.fun · news-image-20261127](https://make.fun/badge/news-image-20261127.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![rank](https://make.fun/badge/news-image-20261127/Revaaa28/makefun-news-image-20261127-v3/rank.svg)](https://make.fun/bounty/news-image-20261127/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![reward](https://make.fun/badge/news-image-20261127/Revaaa28/makefun-news-image-20261127-v3/reward.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
 
 # The Friday Ledger — Friday 27 November 2026 in one image
 
 A broadsheet front page that sums up the whole of Friday 27 November 2026's
 world news in a single 1024×1024 image: **49 stories across 11 regions**,
 every one of them dated to that Friday and sourced on the page.
+
+Competition page: https://make.fun/bounty/news-image-20261127
 
 On the page:
 
